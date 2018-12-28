@@ -1,16 +1,17 @@
 ### **URL**
 
-<The URL Structure (path only, no root url)>
+/api/usuario
 
 ### **Methodo:**
 
-<The request type>
+POST
 
-GET | POST | DELETE | PUT
+URL Parametros
 
-URL Params
-
-<If URL params exist, specify them in accordance with name mentioned in URL section. Separate into optional and required. Document data constraints.>
+`{
+"usuario" : "abc",
+"clave" : "1234"
+}`
 
 Required:
 
