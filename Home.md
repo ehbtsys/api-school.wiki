@@ -6,7 +6,7 @@
 
 POST
 
-URL Parametros
+**### URL Parametros**
 
 `{
 "usuario" : "abc",
@@ -19,7 +19,7 @@ id=[integer]
 
 Optional:
 
-photo_id=[alphanumeric]
+No aplica.
 
 Data Params
 
